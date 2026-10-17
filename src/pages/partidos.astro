@@ -12,6 +12,7 @@ import livrePrompt from '../content/agentes/livre.md?raw';
 import pcpPrompt from '../content/agentes/pcp.md?raw';
 import bePrompt from '../content/agentes/be.md?raw';
 import panPrompt from '../content/agentes/pan.md?raw';
+import jppPrompt from '../content/agentes/jpp.md?raw';
 import moderadorPrompt from '../content/agentes/moderador.md?raw';
 
 const partidos = [
@@ -134,6 +135,21 @@ const partidos = [
     eleitorado: 'Eleitorado urbano progressista com sensibilidade animal e ambiental, jovens, mulheres, profissionais da saúde e educação.',
     prompt: panPrompt,
   },
+  {
+    sigla: 'JPP',
+    nome: 'Juntos Pelo Povo',
+    deputados: 1,
+    deputados_nota: 'eleito pela Madeira, estreia parlamentar em 2025',
+    posicao: 'Regionalista e pragmático, nascido de um movimento de cidadãos na Madeira. Sem alinhamento fixo à esquerda ou à direita. Com agente próprio desde a sessão #02.',
+    linhas: [
+      'Medidas nacionais que ignorem as regiões autónomas',
+      'Financiar políticas com mais carga sobre quem trabalha',
+      'Acordos sem medidas, verbas e calendários concretos',
+      'Decisões sobre as ilhas sem os órgãos regionais',
+    ],
+    eleitorado: 'Famílias madeirenses de classe média e baixa, jovens que trabalham e não conseguem casa, pequenos empresários e agricultores das ilhas.',
+    prompt: jppPrompt,
+  },
 ];
 
 const naoRepresentados = [
@@ -141,11 +157,6 @@ const naoRepresentados = [
     sigla: 'CDS-PP',
     deputados: 2,
     nota: 'Em coligação AD com PSD. Vota em bloco; não tem agente próprio nesta simulação. Os 2 deputados estão contabilizados nos 91 da AD.',
-  },
-  {
-    sigla: 'JPP',
-    deputados: 1,
-    nota: 'Juntos Pelo Povo, partido madeirense. Estreia parlamentar em 2025. Sem programa nacional articulado para sustentar agente próprio. O moderador menciona-o quando relevante para a aritmética ou em temas regionais.',
   },
 ];
 ---

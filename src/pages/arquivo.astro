@@ -40,6 +40,7 @@ const temas = [...new Set(sessoesOrdenadas.map(s => s.data.tema))];
                 <span class="tag">{s.data.tema}</span>
                 {s.data.desfecho === 'acordo-provavel' && <span class="tag outcome-acordo">Acordo</span>}
                 {s.data.desfecho === 'impasse' && <span class="tag outcome-impasse">Impasse</span>}
+                {s.data.desfecho === 'consenso' && <span class="tag outcome-consenso">Consenso</span>}
               </div>
             </a>
           </li>
@@ -155,6 +156,7 @@ const temas = [...new Set(sessoesOrdenadas.map(s => s.data.tema))];
 
 .tag.outcome-acordo { color: #2D5016; border-color: #C5D5B5; background: #F0F5EA; }
 .tag.outcome-impasse { color: #6B2C00; border-color: #E5C5A8; background: #FAEFE3; }
+.tag.outcome-consenso { color: #6B5614; border-color: #E8D5A0; background: #FFF8E8; }
 
 .empty-state {
   font-family: var(--serif);

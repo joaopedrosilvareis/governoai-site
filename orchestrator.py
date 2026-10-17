@@ -44,16 +44,16 @@ MAX_TOKENS_AGENT = 600
 MAX_TOKENS_MODERATOR = 4000
 MAX_TOKENS_REPORT = 5000
 
-ALL_PARTIES = ["psd", "chega", "ps", "il", "livre", "pcp", "pan", "be"]
+ALL_PARTIES = ["psd", "chega", "ps", "il", "livre", "pcp", "pan", "be", "jpp"]
 
 DEPUTIES = {
     "psd": 91, "chega": 60, "ps": 58, "il": 9,
-    "livre": 6, "pcp": 3, "pan": 1, "be": 1,
+    "livre": 6, "pcp": 3, "pan": 1, "be": 1, "jpp": 1,
 }
 
 PARTY_NAMES = {
     "psd": "PSD", "chega": "Chega", "ps": "PS", "il": "IL",
-    "livre": "Livre", "pcp": "PCP", "pan": "PAN", "be": "BE",
+    "livre": "Livre", "pcp": "PCP", "pan": "PAN", "be": "BE", "jpp": "JPP",
 }
 
 # =========================================================================
