@@ -192,7 +192,8 @@ footer {
 /* ============ MOBILE ============ */
 
 @media (max-width: 768px) {
-  .nav-inner { padding: 1rem; }
-  .nav-links { gap: 1rem; font-size: 0.8rem; }
+  .nav-inner { padding: 1rem; flex-wrap: wrap; gap: 0.5rem 1rem; }
+  .nav-links { gap: 0.4rem 1rem; font-size: 0.8rem; flex-wrap: wrap; }
+  .nav-links a.active::after { bottom: -0.25rem; }
   .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
 }

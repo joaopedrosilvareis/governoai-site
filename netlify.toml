@@ -10,3 +10,9 @@
   from = "/agentes"
   to = "/partidos"
   status = 301
+
+# Site novo (dezembro de 2026)
+[[redirects]]
+  from = "/arquivo"
+  to = "/temas"
+  status = 301

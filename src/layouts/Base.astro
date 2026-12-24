@@ -50,10 +50,11 @@ const {
         Governo AI
       </a>
       <ul class="nav-links">
-        <li><a href="/" class={activePage === 'sessoes' ? 'active' : ''}>Sessões</a></li>
-        <li><a href="/partidos" class={activePage === 'partidos' ? 'active' : ''}>Partidos</a></li>
-        <li><a href="/arquivo" class={activePage === 'arquivo' ? 'active' : ''}>Arquivo</a></li>
-        <li><a href="/sobre" class={activePage === 'sobre' ? 'active' : ''}>Sobre</a></li>
+        <li><a href="/">Início</a></li>
+        <li><a href="/temas" class={activePage === 'sessoes' ? 'active' : ''}>Temas</a></li>
+        <li><a href="/caminhos">Os Cinco Caminhos</a></li>
+        <li><a href="/como-funciona">Como funciona</a></li>
+        <li><a href="/sobre">Sobre</a></li>
       </ul>
     </div>
   </nav>
@@ -70,19 +71,16 @@ const {
       <div class="footer-col">
         <h4>Navegar</h4>
         <ul>
-          <li><a href="/">Sessões</a></li>
-          <li><a href="/arquivo">Arquivo</a></li>
+          <li><a href="/temas">Temas</a></li>
           <li><a href="/partidos">Os partidos</a></li>
-          <li><a href="/sobre">Metodologia</a></li>
+          <li><a href="/como-funciona">Como funciona</a></li>
+          <li><a href="/sobre">Sobre</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Participar</h4>
         <ul>
-          <li><a href="/sugerir">Sugerir tema</a></li>
-          {/* Descomentar quando a conta de Instagram estiver criada:
-          <li><a href="https://instagram.com/governoai" target="_blank" rel="noopener">Instagram</a></li>
-          */}
+          <li><a href="https://www.instagram.com/governo_ai/">Instagram</a></li>
           <li><a href="mailto:contacto@governoai.pt">Contacto</a></li>
         </ul>
       </div>
