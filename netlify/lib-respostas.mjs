@@ -28,7 +28,9 @@ export const CAMPOS = {
   F7: um('toc', 'tcp', 'est', 'desemp', 'ref', 'outra'), F8: um('sim', 'nao'),
   F9: um('governoai', 'livro', 'redes', 'escola', 'amigo', 'outro'),
 };
-export const COLUNAS = ['id', 'mes', 'versao', 'lingua', 'repetido', 'minutos', ...Object.keys(CAMPOS)];
+// Versão do texto de autorização. Muda sempre que o aviso de dados mudar (por exemplo, após o parecer de ética).
+export const AVISO = '2026-12-24';
+export const COLUNAS = ['id', 'data', 'aviso', 'versao', 'lingua', 'repetido', 'minutos', ...Object.keys(CAMPOS)];
 
 // Só passa o que está nesta lista. Tudo o resto é ignorado e nunca chega a ser guardado.
 export function limpar(d) {

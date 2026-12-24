@@ -15,7 +15,7 @@ export default async (req, context) => {
   if (!/^\d{4}-\d{2}$/.test(mes)) return json({ erro: 'Mês inválido.' }, 400);
   const s = loja(context), { blobs } = await s.list({ prefix: mes + '/' }), linhas = [];
   for (let i = 0; i < blobs.length; i += 40) linhas.push(...await Promise.all(blobs.slice(i, i + 40).map(b => s.get(b.key, { type: 'json' }))));
-  const csv = '\ufeff' + [COLUNAS.join(';'), ...linhas.filter(Boolean).sort((a, b) => (a.id < b.id ? -1 : 1)).map(r => COLUNAS.map(c => cel(c === 'F6' ? F6[r[c]] : r[c])).join(';'))].join('\r\n') + '\r\n';
+  const csv = '\ufeff' + [COLUNAS.join(';'), ...linhas.filter(Boolean).sort((a, b) => (a.data + a.id < b.data + b.id ? -1 : 1)).map(r => COLUNAS.map(c => cel(c === 'F6' ? F6[r[c]] : r[c])).join(';'))].join('\r\n') + '\r\n';
   return new Response(csv, { headers: { 'content-type': 'text/csv; charset=utf-8', 'cache-control': 'no-store', 'x-total': String(linhas.length) } });
 };
 export const config = { path: '/api/respostas', method: 'GET', rateLimit: { windowLimit: 60, windowSize: 60, aggregateBy: ['ip', 'domain'] } };
