@@ -29,3 +29,10 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Ferramentas e dados locais: nunca publicar
+*.bundle
+*.cmd
+respostas-inquerito.ps1
+respostas-*.csv
+chave.xml

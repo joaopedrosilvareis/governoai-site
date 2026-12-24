@@ -44,13 +44,19 @@ details{margin-top:8px;color:var(--mut);font-size:15px}
   <div>
    <h1>Qual é o teu Caminho?</h1>
    <p class="lead">Na Grande Floresta, cinco animais sábios propuseram cinco formas de viver em conjunto. Este inquérito mostra de qual estás mais perto, sem falar de partidos.</p>
-   <p class="meta">Cerca de 5 minutos · anónimo · para maiores de 18 anos · sem ligação a nenhum partido</p>
+   <p class="meta">5 a 10 minutos · anónimo · para maiores de 18 anos · sem ligação a nenhum partido</p>
   </div>
   <svg viewBox="-40 0 480 340" role="img" aria-label="O teu perfil aparece aqui em pentágono com os cinco Caminhos" style="width:100%;height:auto;display:block;border-radius:20px"><rect x="-40" width="480" height="340" fill="#15241d"/><polygon points="200.0,144.0 226.6,163.3 216.5,194.7 183.5,194.7 173.4,163.3" fill="none" stroke="#2f4a3d" stroke-width="1.2"/><polygon points="200.0,116.0 253.3,154.7 232.9,217.3 167.1,217.3 146.7,154.7" fill="none" stroke="#2f4a3d" stroke-width="1.2"/><polygon points="200.0,88.0 279.9,146.0 249.4,240.0 150.6,240.0 120.1,146.0" fill="none" stroke="#2f4a3d" stroke-width="1.2"/><polygon points="200.0,60.0 306.5,137.4 265.8,262.6 134.2,262.6 93.5,137.4" fill="none" stroke="#2f4a3d" stroke-width="1.2"/><line x1="200" y1="172" x2="200.0" y2="60.0" stroke="#2f4a3d" stroke-width="1.2"/><line x1="200" y1="172" x2="306.5" y2="137.4" stroke="#2f4a3d" stroke-width="1.2"/><line x1="200" y1="172" x2="265.8" y2="262.6" stroke="#2f4a3d" stroke-width="1.2"/><line x1="200" y1="172" x2="134.2" y2="262.6" stroke="#2f4a3d" stroke-width="1.2"/><line x1="200" y1="172" x2="93.5" y2="137.4" stroke="#2f4a3d" stroke-width="1.2"/><polygon points="200.0,110.4 258.6,153.0 236.2,221.8 163.8,221.8 141.4,153.0" fill="rgba(143,209,200,.22)" stroke="#8fd1c8" stroke-width="2.5" stroke-linejoin="round"/><circle cx="200.0" cy="110.4" r="6" fill="#e0823f" stroke="#15241d" stroke-width="2"/><text x="200.0" y="34.0" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="700" font-size="14" fill="#e0823f">Veloz</text><circle cx="258.6" cy="153.0" r="6" fill="#4a95c4" stroke="#15241d" stroke-width="2"/><text x="327.4" y="134.6" text-anchor="start" font-family="Archivo, sans-serif" font-weight="700" font-size="14" fill="#4a95c4">Justo</text><circle cx="236.2" cy="221.8" r="6" fill="#a07fcc" stroke="#15241d" stroke-width="2"/><text x="278.8" y="292.4" text-anchor="start" font-family="Archivo, sans-serif" font-weight="700" font-size="14" fill="#a07fcc">Livre</text><circle cx="163.8" cy="221.8" r="6" fill="#d1a838" stroke="#15241d" stroke-width="2"/><text x="121.2" y="292.4" text-anchor="end" font-family="Archivo, sans-serif" font-weight="700" font-size="14" fill="#d1a838">Ponderado</text><circle cx="141.4" cy="153.0" r="6" fill="#5aae68" stroke="#15241d" stroke-width="2"/><text x="72.6" y="134.6" text-anchor="end" font-family="Archivo, sans-serif" font-weight="700" font-size="14" fill="#5aae68">Regenerativo</text><text x="-20" y="324" font-family="Source Sans 3, sans-serif" font-size="12" fill="#8fa79b">O teu perfil aparece aqui</text></svg>
  </div>
  <div class="consent">
   <label><input type="checkbox" id="c18"> <span>Tenho 18 anos ou mais.</span></label>
-<p style="margin:8px 0 0"><b>As tuas respostas não saem do teu dispositivo.</b> O resultado é calculado aqui, na página. Nesta fase não enviamos nem guardamos nada.</p>
+  <label><input type="checkbox" id="cdat"> <span>Aceito que as minhas respostas, incluindo opiniões políticas, sejam guardadas sem nome nem contactos e usadas para investigação e nos resultados do Governo AI. <b>Opcional.</b></span></label>
+  <p class="small mut" style="margin:6px 0 0">Se não aceitares, vês o teu resultado na mesma e nada sai do teu dispositivo.</p>
+  <details><summary>Como tratamos os dados</summary>
+   <p>Não pedimos nome nem email. Guardamos as respostas, a idade por escalão, a região, a língua, a duração e o mês, sem endereço IP nem cookies. Podes saltar qualquer pergunta.</p>
+   <p>As respostas ficam numa base de dados da Netlify na União Europeia (Frankfurt), a que só o editor tem acesso. A Netlify também aloja o site: trata o endereço IP para entregar a página e travar abusos, e o envio pode passar por servidores fora da UE. Não juntamos o IP às respostas.</p>
+   <p>Só publicamos resultados agregados, nunca respostas individuais. Como não sabemos qual é a tua, não conseguimos apagá-la depois de enviada. Até ao fim do inquérito, podes sair sem enviar nada. Responsável: João Pedro Reis, contacto@governoai.pt.</p>
+  </details>
  </div>
  <button class="go" id="start" disabled>Começar</button>
 </section>
@@ -127,7 +133,8 @@ const C={
  Livre:{n:'Livre',art:'do',c:'#8a63b3',a:'Elefante',d:'Uma sociedade com poucas regras, onde cada pessoa decide a sua vida e quem governa intervém o mínimo possível.',f:'Dás valor à autonomia e à liberdade de cada um decidir o seu caminho.',b:'O risco é que, sem regras comuns, cada um crie a sua e ninguém se entenda.'},
  Ponderado:{n:'Ponderado',art:'da',c:'#b8901a',a:'Coruja',d:'Uma sociedade que decide com base no conhecimento e no planeamento, ouvindo os mais preparados e premiando quem mais se empenha.',f:'Dás valor ao conhecimento, ao estudo e a decisões bem pensadas.',b:'O risco é a lentidão: estudar tanto que as decisões nunca chegam.'},
  Regenerativo:{n:'Regenerativo',art:'da',c:'#3e8f4b',a:'Tartaruga',d:'Uma sociedade que pensa no longo prazo, protege a natureza e o que herdou, e quer deixar às próximas gerações mais do que recebeu.',f:'Dás valor ao longo prazo, à natureza e ao que herdámos.',b:'O risco é a imobilidade: proteger tanto que pouco muda.'}};
-const ENDPOINT='';
+// Na pré-visualização do claude.ai não há servidor: as respostas ficam na página.
+const ENDPOINT=/claude/.test(location.hostname)?'':'/api/inquerito';
 const K=Object.keys(C);
 const SH={Veloz:'crescimento, produção e competição',Justo:'igualdade e proteção de todos',Livre:'poucas regras, cada um decide',Ponderado:'conhecimento, planeamento e mérito',Regenerativo:'longo prazo, natureza e herança'};
 const L4=['Muito mais A','Um pouco mais A','Um pouco mais B','Muito mais B'];
@@ -163,7 +170,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const R={schema:'cinco-caminhos-v0.1',started:null,A:{},Aside:{},B:{},C:{alloc:{}},E:{},F:{}};
 const LET='ABCDE';
 const cOrder=shuffle(K);
-const bOrder=shuffle(ENDPOINT?BI:BI.filter(b=>b[0]!=='B_at'));
+const bOrder=shuffle(BI);
 
 // pages
 const P=[];
@@ -185,7 +192,7 @@ P.push({k:'multi',blk:'Sobre si',t:'Para terminar, um pouco sobre si',help:'Serv
  {id:'F1',type:'year',q:'Ano de nascimento'},
  {id:'F2',type:'choice',q:'Sexo',o:[['Mulher','m'],['Homem','h'],['Outro','o'],['Prefiro não dizer','pnd']]},
  {id:'F3',type:'choice',q:'Escolaridade mais elevada concluída',o:[['Até ao 9.º ano','basico'],['Secundário','sec'],['Licenciatura','lic'],['Mestrado ou mais','mest']]},
- {id:'F4',type:'select',q:'Região onde vive',o:['Norte','Centro','Oeste e Vale do Tejo','Grande Lisboa','Península de Setúbal','Alentejo','Algarve','Região Autónoma dos Açores','Região Autónoma da Madeira']},
+ {id:'F4',type:'select',q:'Região onde vive',o:['Norte','Centro','Oeste e Vale do Tejo','Grande Lisboa','Península de Setúbal','Alentejo','Algarve','Região Autónoma dos Açores','Região Autónoma da Madeira','Fora de Portugal']},
  {id:'F5',type:'choice',q:'Tipo de zona onde vive',o:[['Cidade grande','cidade'],['Cidade média ou vila','vila'],['Zona rural','rural']]}]});
 P.push({k:'multi',blk:'Sobre si',t:'Quase no fim',items:[
  {id:'F6',type:'choice',q:'Há quantos anos vive nesta região?',o:[['Menos de 5','<5'],['Entre 5 e 20','5-20'],['Mais de 20','>20'],['Sempre vivi aqui','sempre']]},
@@ -193,8 +200,8 @@ P.push({k:'multi',blk:'Sobre si',t:'Quase no fim',items:[
  {id:'F8',type:'choice',q:'Tem filhos menores?',o:[['Sim','sim'],['Não','nao']]},
  {id:'F9',type:'choice',q:'Como chegou a este inquérito?',o:[['Governo AI','governoai'],['Livro ou apresentação do livro','livro'],['Redes sociais','redes'],['Escola ou universidade','escola'],['Amigo ou familiar','amigo'],['Outro','outro']]}]});
 
-// Sem ENDPOINT não há recolha: as perguntas que só servem a investigação (E, F) não são feitas.
-if(!ENDPOINT)for(let i=P.length-1;i>=0;i--)if(P[i].items&&P[i].k==='multi'&&/^[EF]/.test(P[i].items[0].id))P.splice(i,1);
+// Sem autorização para guardar, não se fazem as perguntas que só servem a investigação (E, F e controlo de atenção).
+function semRecolha(){for(let i=P.length-1;i>=0;i--){const p=P[i];if(!p.items)continue;if(p.k==='likert')p.items=p.items.filter(x=>x[0]!=='B_at');if(!p.items.length||(p.k==='multi'&&/^[EF]/.test(p.items[0].id)))P.splice(i,1)}}
 let pi=0;
 const Q=document.getElementById('q');
 const store=(id,v)=>{const g=id[0];(R[g]||(R[g]={}))[id]=v};
@@ -268,7 +275,7 @@ Q.addEventListener('input',e=>{
  if(t.dataset.year){const y=+t.value;R.F.F1=y>=1920&&y<=2008?y:undefined}
 });
 const c18=document.getElementById('c18');c18.onchange=()=>{document.getElementById('start').disabled=!(c18.checked)};
-document.getElementById('start').onclick=()=>{R.started=new Date();R.consent={adult:true,data:false};document.getElementById('intro').style.display='none';document.getElementById('barwrap').style.display='block';Q.style.display='block';render()};
+document.getElementById('start').onclick=()=>{R.started=new Date();R.consent={adult:true,data:document.getElementById('cdat').checked};if(!R.consent.data)semRecolha();document.getElementById('intro').style.display='none';document.getElementById('barwrap').style.display='block';Q.style.display='block';render()};
 
 function band(y){if(!y)return null;const a=new Date().getFullYear()-y;return a<25?'18-24':a<35?'25-34':a<45?'35-44':a<55?'45-54':a<65?'55-64':a<75?'65-74':'75+'}
 function scores(){
@@ -291,9 +298,10 @@ function radar(prof){
   const [lx,ly]=pt(i,R0+30);s+=`<text x="${lx}" y="${ly+5}" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="600" font-size="16" fill="${C[k].c}">${C[k].n}</text>`});
  return s+'</svg>'}
 
+function repetido(){try{const r=sessionStorage.getItem('inq')==='1';sessionStorage.setItem('inq','1');return r}catch(e){return false}}
 function finish(){
  const fin=new Date(),S=scores(),sorted=K.slice().sort((a,b)=>S.prof[b]-S.prof[a]),top=sorted[0],second=sorted[1],low=sorted[4];
- const out={schema:R.schema,lang:document.documentElement.lang,mode:'teste',started:R.started.toISOString(),finished:fin.toISOString(),duration_sec:Math.round((fin-R.started)/1000),
+ const out={schema:R.schema,lang:document.documentElement.lang,repeat:repetido(),duration_sec:Math.round((fin-R.started)/1000),
   consent:R.consent,presentation:{society_letters:Object.fromEntries(cOrder.map((c,i)=>[LET[i],c]))},
   A:R.A,B:R.B,C:{alloc:R.C.alloc,least:R.C.C2||null,portugal_today:R.C.C3||null},E:R.E,
   F:Object.assign({},R.F,{F1:undefined,age_band:band(R.F.F1)}),
@@ -322,11 +330,10 @@ function finish(){
  document.getElementById('again').onclick=()=>location.reload();
  window.scrollTo({top:0});
 }
-// Integração no website: definir ENDPOINT para um serviço próprio (servidor na UE) que receba o JSON por POST.
+// O servidor (netlify/functions/inquerito.mjs) só guarda os campos que conhece e exige o consentimento.
 function send(out){
  const msg=t=>{const el=document.getElementById('sent');if(el)el.textContent=t};
- if(!ENDPOINT){setTimeout(()=>msg('As tuas respostas ficaram só neste dispositivo.'),0);return}
- out.mode='producao';
+ if(!ENDPOINT||!out.consent.data){setTimeout(()=>msg('As tuas respostas ficaram só neste dispositivo.'),0);return}
  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(out)})
   .then(r=>msg(r.ok?'Respostas guardadas. Obrigado!':'Não foi possível guardar as respostas.'))
   .catch(()=>msg('Não foi possível guardar as respostas.'));
